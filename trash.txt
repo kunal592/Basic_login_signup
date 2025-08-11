@@ -1,3 +1,0 @@
-git remote add origin https://github.com/kunal592/Basic_login_signup.git
-git branch -M main
-git push -u origin main
